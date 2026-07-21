@@ -1,4 +1,4 @@
-# ClaudeCodeForge (한국어 가이드)
+# ClaudeCodeForge 
 
 **ClaudeCodeForge**는 윈도우(Windows) 환경에서 **Claude Code CLI** 개발 환경을 더블클릭 한 번으로 즉시 구축해 주는 세련되고 가벼운 원클릭 네이티브 설치 프로그램입니다.
 
@@ -36,13 +36,11 @@
 *   **`setup.bat`**: 실행 진입점 배치 파일입니다. 관리자 권한 획득을 유도하고, 윈도우 인코딩 환경에 맞게 `setup.ps1`을 UTF-8 BOM 인코딩으로 강제 변환 후 실행하여 한글 깨짐 및 문법 해석 에러를 원천 방지합니다.
 *   **`setup.ps1`**: WPF GUI 화면을 렌더링하고 실제 파일 감지, `winget` 무인 설치, 윈도우 레지스트리 환경변수 변경 등의 핵심 비즈니스 로직을 처리하는 파워쉘 스크립트입니다.
 
-### 클린 소스코드 보존 정책
-*   **`.gitignore` 포함**: 개인 설정 파일이나 임시 로그 파일, 그리고 실수로 노출될 수 있는 API Key 등의 민감한 정보가 깃허브에 커밋되지 않도록 철저히 필터링되어 있습니다.
 
 ---
 ---
 
-# ClaudeCodeForge (English Guide)
+# ClaudeCodeForge
 
 **ClaudeCodeForge** is a sleek, lightweight, one-click native installer designed to instantly forge the **Claude Code CLI** developer environment on Windows systems.
 
@@ -80,5 +78,4 @@ It diagnoses your environment, silently installs missing dependencies (Git and N
 *   **`setup.bat`**: The wrapper entry point. It handles UAC promotion, forces UTF-8 BOM encoding on the script for system compatibility, and executes the PowerShell runtime.
 *   **`setup.ps1`**: The engine containing the XAML GUI definitions, dependency installer routines, and Registry environment setters.
 
-### Clean Setup Policies
-*   **`.gitignore` Included**: Prevents IDE preferences, cache logs, and accidental credentials/API keys leaks to GitHub.
+
