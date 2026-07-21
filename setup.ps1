@@ -1,4 +1,4 @@
-﻿# Load Assemblies
+# Load Assemblies
 Add-Type -AssemblyName PresentationFramework
 Add-Type -AssemblyName PresentationCore
 Add-Type -AssemblyName WindowsBase
@@ -20,7 +20,7 @@ function Update-UI {
 [xml]$xaml = @"
 <Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="Claude Code One-Click Installer" Height="580" Width="520"
+        Title="ClaudeCodeForge - One-Click Installer" Height="580" Width="520"
         Background="#121212" WindowStartupLocation="CenterScreen" ResizeMode="NoResize">
     <Window.Resources>
         <Style x:Key="ModernButton" TargetType="Button">
@@ -75,7 +75,7 @@ function Update-UI {
 
         <!-- 1. Header -->
         <StackPanel Grid.Row="0" Margin="0,0,0,15">
-            <TextBlock Text="Claude Code Installer" FontSize="22" FontWeight="Bold" Foreground="#F4F4F5"/>
+            <TextBlock Text="ClaudeCodeForge" FontSize="22" FontWeight="Bold" Foreground="#F4F4F5"/>
             <TextBlock Text="Automatically diagnoses and installs Claude Code on Windows." FontSize="12" Foreground="#A1A1AA" Margin="0,5,0,0"/>
         </StackPanel>
 
@@ -285,7 +285,7 @@ $btnInstall.Add_Click({
     $progBar.Value = 5
     $txtProgress.Text = "Initializing installation..."
     Write-Log "============================================"
-    Write-Log "Starting Claude Code One-Click Installation"
+    Write-Log "Starting ClaudeCodeForge Installation"
     Write-Log "============================================"
 
     # Check Winget
